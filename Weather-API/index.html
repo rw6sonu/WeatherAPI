@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather API</title>
+    <!-- style file attachment -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- bootstrap file attachment -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+
+    <!-- bootstrap icon attachment -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- font file attachment -->
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+
+</head>
+
+<div class="weather-box d-flex justify-content-between p-4">
+    <div class="col-5 me-4">
+        <div class="weather-left">
+            <h1 class="mb-4"> Weather App</h1>
+            <div id="currentDate"></div>
+            <div id="weatherDetail">
+                
+            </div>
+        </div>
+        <div class=" weekly-weather mt-5" id="weekly-weather"style="display:none;"></div>
+    </div>
+
+    <div class="col-6">
+        <input type="text" id="city" placeholder="Enter city name" class="mb-4"
+            style="padding:5px; border-radius: 10px; border: none;">
+        <button onclick="getWeather()">Check Weather</button>
+        <div class="row mt-4">
+
+            <div  id="cityWeather"></div>
+
+        </div>
+
+    </div>
+    </div>
+
+    <body>
+        <script src="./assets/js/script.js"></script>
+        <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>
